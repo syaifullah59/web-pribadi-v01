@@ -2,8 +2,20 @@
 <html lang="en">
     <head>
         <title> home</title>
+        <link rel="stylesheet" href="style.css">
     </head>
     <body>
+        <style>
+            h2 {
+                color: blue;
+                font-family: Arial, sans-serif;
+                text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+            }
+            nav {
+                text-align: center;
+                margin-bottom: 20px;
+            }
+        </style>
         <!-- navigasi -->
          <nav>
             <a href="index.html">Home</a> |
@@ -13,21 +25,21 @@
          </nav>
          <hr>
          <!-- bagian profil -->
-          <header>
+          <header style="text-align: center;">
             <img src="IMG_0779.JPG" alt="Foto Profil" width="150" height="50%;">
-            <h1>nama lengkap</h1>
+            <h1 style="text-align: center;">nama lengkap</h1>
             <p><em>(jabatan:panglima tempur)</em></p>
           </header>
           <main>
             <!-- bagian overview -->
-             <section style="align: center;">
+             <section style="text-align: center;">
                 <h2>Overview</h2>
                 <p>hi, saya adalah web developer. saat ini sedang belajar html di petani kode.</p>
              </section>
              <!-- bagian skill & pengalam (menggunakan tabel agar sesuai coretan desain) -->
                 <section>
                     <h2>Skill & Pengalaman</h2>
-                    <table border="1" cellpadding="10">
+                    <table border="1" width="100%" cellspacing="0" cellpadding="10">
                         <tr>
                             <th>Skill</th>
                             <th>Pengalaman</th>
@@ -44,6 +56,25 @@
                             <td>JavaScript</td>
                             <td>6 bulan</td>
                         </tr>
+                        </section>
+                        <section>
+                        <tr>
+                            <td>HTML</td>
+                            <td>1 tahun</td>
+                        </tr>
+                        <tr>
+                            <td>CSS</td>
+                            <td>1 tahun</td>
+                        </tr>
+                        <tr>
+                            <td>JavaScript</td>
+                            <td>6 bulan</td>
+                        </tr>
+                        </section>
+                        <!-- footer -->
+                         <footer style="text-align: center;">
+                            <p>copyright 2020 @ syamil.</p>
+                         </footer>
                  </table>
           </main>
     </body>
