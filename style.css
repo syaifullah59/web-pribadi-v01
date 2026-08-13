@@ -1,6 +1,37 @@
-nav {
-    background-color: blueviolet;
+/* all elements */
+/* * { */
+    background-color: #3b0aec;
+    font-family: times new roman;
+    color: white;
 }
+
+/* selector tag */
 header {
-    background-color: #f2f2f2;
+    background-color: #3b0aec;
+    padding: 20px;
+    text-align: center;
 }
+
+header,
+h1 {
+    color: #dc079c;
+    font-size: 36px;
+}
+/* desendent selection */
+main selection p {
+    background-color: #0f044d;
+    font-size: 36px;
+}
+
+/* child selection */
+header >h1 {
+    color: #dc079c;
+    font-size: 36px;
+}
+
+/* class */
+.title {
+    color: white;
+    front-size: 36px;
+}
+
